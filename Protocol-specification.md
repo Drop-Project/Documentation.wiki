@@ -1,0 +1,1 @@
+The protocol is built very straight forwarded and there is a predefined order that defines when a device has to send which data. You cannot skip any step, but you're allowed to cancel the process at any time by closing the connection.
