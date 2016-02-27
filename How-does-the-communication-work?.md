@@ -1,0 +1,1 @@
+To enable great power by supporting multiple platforms it's needed to determine a protocol specification every client and server implements.
