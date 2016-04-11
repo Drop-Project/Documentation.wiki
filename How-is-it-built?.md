@@ -1,1 +1,1 @@
-Every application is built out of two main parts: A client for sending files and a server for receiving them.
+The Drop application is built out of two main parts: A client for sending files, and a server for receiving them.
